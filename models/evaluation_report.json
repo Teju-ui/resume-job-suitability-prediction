@@ -1,0 +1,598 @@
+{
+  "selected_model": "Soft-Voting Ensemble (LR+SVM+RF)",
+  "duplicate_and_leakage_audit": {
+    "candidate_id_overlap": 0,
+    "job_id_overlap": 0,
+    "exact_resume_text_overlap": 0,
+    "exact_jd_text_overlap": 0,
+    "near_duplicate_resumes_cos_ge_090": 0,
+    "max_cross_split_resume_cosine": 0.8824,
+    "near_duplicate_jds_cos_ge_090": 0,
+    "max_cross_split_jd_cosine": 0.8787
+  },
+  "test_total": 360,
+  "test_errors": 46,
+  "ood_total": 210,
+  "ood_errors": 30,
+  "error_breakdown": {
+    "false_positives_unsuitable_promoted": 9,
+    "false_negatives_viable_rejected": 6,
+    "suitable_partial_boundary_swaps": 31
+  },
+  "top_features_permutation": [
+    {
+      "Feature": "mandatory_gate_interaction",
+      "Importance": 0.04441694622049262,
+      "Std": 0.014419062791831248
+    },
+    {
+      "Feature": "mandatory_skill_coverage",
+      "Importance": 0.025588100952244005,
+      "Std": 0.013393610639888264
+    },
+    {
+      "Feature": "edu_deficit_flag",
+      "Importance": 0.019608129896912747,
+      "Std": 0.009569064622515723
+    },
+    {
+      "Feature": "matched_mandatory_log",
+      "Importance": 0.015709224937372337,
+      "Std": 0.00803276475912149
+    },
+    {
+      "Feature": "missing_mandatory_log",
+      "Importance": 0.014908354383269954,
+      "Std": 0.007626252305054508
+    },
+    {
+      "Feature": "skill_jaccard",
+      "Importance": 0.010031102328171289,
+      "Std": 0.012154249801647317
+    },
+    {
+      "Feature": "exp_ratio",
+      "Importance": 0.00666816907546756,
+      "Std": 0.008511254240012422
+    },
+    {
+      "Feature": "overall_skill_coverage",
+      "Importance": 0.00492979193826606,
+      "Std": 0.011018149827893207
+    },
+    {
+      "Feature": "exp_diff",
+      "Importance": 0.003430184315233046,
+      "Std": 0.011332898207958528
+    },
+    {
+      "Feature": "cand_exp_missing",
+      "Importance": 0.0011572807956027331,
+      "Std": 0.004809311499703535
+    },
+    {
+      "Feature": "has_preferred_skills",
+      "Importance": 0.0,
+      "Std": 0.0
+    },
+    {
+      "Feature": "word_tfidf_cosine",
+      "Importance": -0.0006253842658720865,
+      "Std": 0.009707574498216033
+    }
+  ],
+  "subgroup_job_category": {
+    "Backend Software Engineer": {
+      "count": 46,
+      "accuracy": 0.8696,
+      "macro_f1": 0.7452
+    },
+    "Business / Data Analyst": {
+      "count": 35,
+      "accuracy": 0.9429,
+      "macro_f1": 0.8413
+    },
+    "Cybersecurity Analyst": {
+      "count": 26,
+      "accuracy": 0.7692,
+      "macro_f1": 0.7315
+    },
+    "Data Engineer": {
+      "count": 43,
+      "accuracy": 0.907,
+      "macro_f1": 0.813
+    },
+    "Data Scientist": {
+      "count": 30,
+      "accuracy": 0.8,
+      "macro_f1": 0.8013
+    },
+    "DevOps / Cloud Engineer": {
+      "count": 34,
+      "accuracy": 0.8529,
+      "macro_f1": 0.745
+    },
+    "Frontend Developer": {
+      "count": 46,
+      "accuracy": 0.8696,
+      "macro_f1": 0.6171
+    },
+    "Machine Learning Engineer": {
+      "count": 33,
+      "accuracy": 0.9697,
+      "macro_f1": 0.9487
+    },
+    "Product Manager": {
+      "count": 35,
+      "accuracy": 0.8571,
+      "macro_f1": 0.8096
+    },
+    "QA Automation Engineer": {
+      "count": 32,
+      "accuracy": 0.8438,
+      "macro_f1": 0.7691
+    }
+  },
+  "subgroup_archetype": {
+    "adjacent_domain": {
+      "count": 124,
+      "accuracy": 0.9435,
+      "macro_f1": 0.7516
+    },
+    "cross_domain": {
+      "count": 93,
+      "accuracy": 0.9785,
+      "macro_f1": 0.4946
+    },
+    "same_domain": {
+      "count": 143,
+      "accuracy": 0.7413,
+      "macro_f1": 0.721
+    }
+  },
+  "subgroup_missing_metadata": {
+    "complete_metadata": {
+      "count": 246,
+      "accuracy": 0.8699,
+      "macro_f1": 0.7933
+    },
+    "has_missing_metadata": {
+      "count": 114,
+      "accuracy": 0.8772,
+      "macro_f1": 0.8135
+    }
+  },
+  "ood_job_category": {
+    "Bioinformatics & Computational Biology": {
+      "count": 75,
+      "accuracy": 0.8533,
+      "macro_f1": 0.6847
+    },
+    "Robotics & Embedded AI Engineer": {
+      "count": 75,
+      "accuracy": 0.92,
+      "macro_f1": 0.7712
+    },
+    "Site Reliability & FinOps Engineer": {
+      "count": 60,
+      "accuracy": 0.7833,
+      "macro_f1": 0.6724
+    }
+  },
+  "sample_false_positives": [
+    {
+      "candidate_id": "TE_C0021",
+      "job_id": "TE_J0041",
+      "job_category": "Data Scientist",
+      "candidate_primary_role": "Data Scientist",
+      "match_archetype": "same_domain",
+      "true_label": "Unsuitable",
+      "predicted_label": "Partially Suitable",
+      "probabilities": {
+        "Unsuitable": 0.4175,
+        "Partially Suitable": 0.5103,
+        "Suitable": 0.0722
+      },
+      "experience_years_raw": 2.4,
+      "required_exp_raw": 6.0,
+      "education_raw": "High School",
+      "required_edu_raw": "Master's Degree",
+      "key_features": {
+        "mandatory_skill_coverage": 0.8,
+        "overall_skill_coverage": 0.6667,
+        "pair_dynamic_char_cosine": 0.3106,
+        "pair_dynamic_word_cosine": 0.1308,
+        "skills_verified_in_narrative_ratio": 0.0,
+        "mandatory_gate_interaction": 0.495,
+        "word_tfidf_cosine": 0.1685,
+        "lsa_semantic_cosine": 0.5185,
+        "exp_diff": -4.0,
+        "exp_deficit_flag": 1.0,
+        "cand_exp_missing": 0.0,
+        "edu_diff": -3.0
+      },
+      "resume_excerpt": "Data Scientist Candidate\nWork History: Data Scientist (2024 - Present)\nTechnical Skills: a/b testing, machine learning, numpy, pandas, python, scikit-learn, seaborn, spark, sql, stakeholder management, statistics, tableau\nEducation: Secondary School Certificate",
+      "jd_excerpt": "Job Title: Senior Data Scientist\nWe are seeking a Senior Data Scientist to design, build, and scale impactful solutions.\nMandatory Requirements:\n- 6+ years of relevant industry experience\n- Strong proficiency in machine learning, statistics, python, sklearn\n- Demonstrated communication\n- Master's Degree in Computer Sci"
+    },
+    {
+      "candidate_id": "TE_C0057",
+      "job_id": "TE_J0007",
+      "job_category": "Product Manager",
+      "candidate_primary_role": "Product Manager",
+      "match_archetype": "same_domain",
+      "true_label": "Unsuitable",
+      "predicted_label": "Partially Suitable",
+      "probabilities": {
+        "Unsuitable": 0.0876,
+        "Partially Suitable": 0.8012,
+        "Suitable": 0.1112
+      },
+      "experience_years_raw": 0.9,
+      "required_exp_raw": 5.0,
+      "education_raw": "Master's Degree",
+      "required_edu_raw": "Master's Degree",
+      "key_features": {
+        "mandatory_skill_coverage": 0.8,
+        "overall_skill_coverage": 0.7143,
+        "pair_dynamic_char_cosine": 0.3493,
+        "pair_dynamic_word_cosine": 0.1852,
+        "skills_verified_in_narrative_ratio": 0.0,
+        "mandatory_gate_interaction": 0.495,
+        "word_tfidf_cosine": 0.2988,
+        "lsa_semantic_cosine": 0.5425,
+        "exp_diff": -4.0,
+        "exp_deficit_flag": 1.0,
+        "cand_exp_missing": 0.0,
+        "edu_diff": 0.0
+      },
+      "resume_excerpt": "Product Manager Candidate\nWork History: Product Manager (2025 - Present)\nTechnical Skills: agile, analytical thinking, cross-functional collaboration, data visualization, jira, leadership, roadmap planning, scrum, stakeholder management, user research\nEducation: M.S. in Computer Science",
+      "jd_excerpt": "Job Title: Senior Product Manager\nWe are seeking a Senior Product Manager to design, build, and scale impactful solutions.\nMandatory Requirements:\n- 5+ years of relevant industry experience\n- Strong proficiency in scrum, Product Management, user research, agile\n- Demonstrated analytical thinking\n- Master's Degree in Co"
+    },
+    {
+      "candidate_id": "TE_C0069",
+      "job_id": "TE_J0031",
+      "job_category": "Data Scientist",
+      "candidate_primary_role": "Business / Data Analyst",
+      "match_archetype": "adjacent_domain",
+      "true_label": "Unsuitable",
+      "predicted_label": "Partially Suitable",
+      "probabilities": {
+        "Unsuitable": 0.177,
+        "Partially Suitable": 0.73,
+        "Suitable": 0.093
+      },
+      "experience_years_raw": 4.9,
+      "required_exp_raw": 4.0,
+      "education_raw": "Master's Degree",
+      "required_edu_raw": "PhD",
+      "key_features": {
+        "mandatory_skill_coverage": 0.8,
+        "overall_skill_coverage": 0.625,
+        "pair_dynamic_char_cosine": 0.3144,
+        "pair_dynamic_word_cosine": 0.0885,
+        "skills_verified_in_narrative_ratio": 0.4,
+        "mandatory_gate_interaction": 0.7833,
+        "word_tfidf_cosine": 0.0609,
+        "lsa_semantic_cosine": 0.0931,
+        "exp_diff": 1.0,
+        "exp_deficit_flag": 0.0,
+        "cand_exp_missing": 0.0,
+        "edu_diff": -1.0
+      },
+      "resume_excerpt": "Business / Data Analyst Candidate\nSummary: Business / Data Analyst with 5+ years of hands-on experience delivering production systems.\nTechnical Skills: a/b testing, analytical thinking, business intelligence, data modeling, excel, looker, power bi, python, stakeholder management, statistics, tableau\nExperience Highlig",
+      "jd_excerpt": "Job Title: Mid-Level Data Scientist\nWe are seeking a Mid-Level Data Scientist to design, build, and scale impactful solutions.\nMandatory Requirements:\n- 4+ years of relevant industry experience\n- Strong proficiency in sql, python, machine learning, statistics\n- Demonstrated stakeholder management\n- PhD in Computer Scie"
+    }
+  ],
+  "sample_false_negatives": [
+    {
+      "candidate_id": "TE_C0018",
+      "job_id": "TE_J0002",
+      "job_category": "Backend Software Engineer",
+      "candidate_primary_role": "QA Automation Engineer",
+      "match_archetype": "cross_domain",
+      "true_label": "Partially Suitable",
+      "predicted_label": "Unsuitable",
+      "probabilities": {
+        "Unsuitable": 0.4717,
+        "Partially Suitable": 0.4715,
+        "Suitable": 0.0569
+      },
+      "experience_years_raw": 4.0,
+      "required_exp_raw": 2.0,
+      "education_raw": "Associate Degree",
+      "required_edu_raw": null,
+      "key_features": {
+        "mandatory_skill_coverage": 0.6667,
+        "overall_skill_coverage": 0.5,
+        "pair_dynamic_char_cosine": 0.2343,
+        "pair_dynamic_word_cosine": 0.0535,
+        "skills_verified_in_narrative_ratio": 0.0,
+        "mandatory_gate_interaction": 0.6667,
+        "word_tfidf_cosine": 0.0416,
+        "lsa_semantic_cosine": 0.0532,
+        "exp_diff": 2.0,
+        "exp_deficit_flag": 0.0,
+        "cand_exp_missing": 0.0,
+        "edu_diff": 0.0
+      },
+      "resume_excerpt": "QA Automation Engineer Candidate\nWork History: QA Automation Engineer (2022 - Present)\nTechnical Skills: agile, api testing, attention to detail, ci/cd, communication, git, java, jira, postman, problem solving, pytest, python, selenium, sql, test automation\nExperience Highlights:\n- Reduced escaped production defects by",
+      "jd_excerpt": "Job Title: Mid-Level Backend Software Engineer\nWe are seeking a Mid-Level Backend Software Engineer to design, build, and scale impactful solutions.\nMandatory Requirements:\n- 2+ years of relevant industry experience\n- Strong proficiency in java, REST API, postgresql, sql\n- Demonstrated communication\nPreferred / Nice to"
+    },
+    {
+      "candidate_id": "TE_C0004",
+      "job_id": "TE_J0034",
+      "job_category": "DevOps / Cloud Engineer",
+      "candidate_primary_role": "DevOps / Cloud Engineer",
+      "match_archetype": "same_domain",
+      "true_label": "Partially Suitable",
+      "predicted_label": "Unsuitable",
+      "probabilities": {
+        "Unsuitable": 0.4773,
+        "Partially Suitable": 0.4655,
+        "Suitable": 0.0572
+      },
+      "experience_years_raw": null,
+      "required_exp_raw": 2.0,
+      "education_raw": "Bachelor's Degree",
+      "required_edu_raw": "Associate Degree",
+      "key_features": {
+        "mandatory_skill_coverage": 0.4,
+        "overall_skill_coverage": 0.4444,
+        "pair_dynamic_char_cosine": 0.31,
+        "pair_dynamic_word_cosine": 0.1209,
+        "skills_verified_in_narrative_ratio": 0.5,
+        "mandatory_gate_interaction": 0.325,
+        "word_tfidf_cosine": 0.1831,
+        "lsa_semantic_cosine": 0.2921,
+        "exp_diff": 0.0,
+        "exp_deficit_flag": 0.0,
+        "cand_exp_missing": 1.0,
+        "edu_diff": 0.0
+      },
+      "resume_excerpt": "DevOps / Cloud Engineer Candidate\nSummary: Motivated DevOps / Cloud Engineer focused on building reliable software and analytical solutions.\nTechnical Skills: ci/cd, communication, docker, gcp, linux, nginx, prometheus, terraform\nExperience Highlights:\n- Automated multi-region EKS cluster provisioning using Terraform m",
+      "jd_excerpt": "Job Title: Mid-Level DevOps / Cloud Engineer\nWe are seeking a Mid-Level DevOps / Cloud Engineer to design, build, and scale impactful solutions.\nMandatory Requirements:\n- 2+ years of relevant industry experience\n- Strong proficiency in terraform, aws, docker, Kubernetes\n- Demonstrated incident response\n- Associate Degr"
+    },
+    {
+      "candidate_id": "TE_C0024",
+      "job_id": "TE_J0006",
+      "job_category": "Cybersecurity Analyst",
+      "candidate_primary_role": "DevOps / Cloud Engineer",
+      "match_archetype": "adjacent_domain",
+      "true_label": "Partially Suitable",
+      "predicted_label": "Unsuitable",
+      "probabilities": {
+        "Unsuitable": 0.5016,
+        "Partially Suitable": 0.4677,
+        "Suitable": 0.0307
+      },
+      "experience_years_raw": 3.4,
+      "required_exp_raw": 2.0,
+      "education_raw": "Bachelor's Degree",
+      "required_edu_raw": "Bachelor's Degree",
+      "key_features": {
+        "mandatory_skill_coverage": 0.5,
+        "overall_skill_coverage": 0.3333,
+        "pair_dynamic_char_cosine": 0.2425,
+        "pair_dynamic_word_cosine": 0.0678,
+        "skills_verified_in_narrative_ratio": 0.0,
+        "mandatory_gate_interaction": 0.5,
+        "word_tfidf_cosine": 0.073,
+        "lsa_semantic_cosine": 0.1697,
+        "exp_diff": 1.0,
+        "exp_deficit_flag": 0.0,
+        "cand_exp_missing": 0.0,
+        "edu_diff": 0.0
+      },
+      "resume_excerpt": "DevOps Candidate\nWork History: DevOps (2023 - Present)\nTechnical Skills: AWS, communication, docker, github actions, incident response, kubernetes, linux, mentoring, nginx, terraform\nEducation: B.S. in Computer Science",
+      "jd_excerpt": "Job Title: Mid-Level Cybersecurity Analyst\nWe are seeking a Mid-Level Cybersecurity Analyst to design, build, and scale impactful solutions.\nMandatory Requirements:\n- 2+ years of relevant industry experience\n- Strong proficiency in owasp, linux, network security, vulnerability assessment, incident response\n- Demonstrat"
+    }
+  ],
+  "sample_boundary_errors": [
+    {
+      "candidate_id": "TE_C0008",
+      "job_id": "TE_J0008",
+      "job_category": "QA Automation Engineer",
+      "candidate_primary_role": "QA Automation Engineer",
+      "match_archetype": "same_domain",
+      "true_label": "Partially Suitable",
+      "predicted_label": "Suitable",
+      "probabilities": {
+        "Unsuitable": 0.0112,
+        "Partially Suitable": 0.2398,
+        "Suitable": 0.749
+      },
+      "experience_years_raw": 7.2,
+      "required_exp_raw": 2.0,
+      "education_raw": "Bachelor's Degree",
+      "required_edu_raw": null,
+      "key_features": {
+        "mandatory_skill_coverage": 0.75,
+        "overall_skill_coverage": 0.5,
+        "pair_dynamic_char_cosine": 0.347,
+        "pair_dynamic_word_cosine": 0.1599,
+        "skills_verified_in_narrative_ratio": 0.0,
+        "mandatory_gate_interaction": 0.7344,
+        "word_tfidf_cosine": 0.2896,
+        "lsa_semantic_cosine": 0.5366,
+        "exp_diff": 5.0,
+        "exp_deficit_flag": 0.0,
+        "cand_exp_missing": 0.0,
+        "edu_diff": 0.0
+      },
+      "resume_excerpt": "QA Automation Engineer Candidate\nSummary: QA Automation Engineer with 7+ years of hands-on experience delivering production systems.\nTechnical Skills: attention to detail, ci/cd, communication, git, java, problem solving, pytest, python, selenium\nEducation: B.Tech in Information Technology",
+      "jd_excerpt": "Job Title: Mid-Level QA Automation Engineer\nWe are seeking a Mid-Level QA Automation Engineer to design, build, and scale impactful solutions.\nMandatory Requirements:\n- 2+ years of relevant industry experience\n- Strong proficiency in api testing, selenium, python\n- Demonstrated communication\nPreferred / Nice to Have:\n-"
+    },
+    {
+      "candidate_id": "TE_C0009",
+      "job_id": "TE_J0009",
+      "job_category": "Business / Data Analyst",
+      "candidate_primary_role": "Business / Data Analyst",
+      "match_archetype": "same_domain",
+      "true_label": "Partially Suitable",
+      "predicted_label": "Suitable",
+      "probabilities": {
+        "Unsuitable": 0.0003,
+        "Partially Suitable": 0.0508,
+        "Suitable": 0.9489
+      },
+      "experience_years_raw": 5.1,
+      "required_exp_raw": 2.0,
+      "education_raw": "Bachelor's Degree",
+      "required_edu_raw": "Master's Degree",
+      "key_features": {
+        "mandatory_skill_coverage": 1.0,
+        "overall_skill_coverage": 0.875,
+        "pair_dynamic_char_cosine": 0.382,
+        "pair_dynamic_word_cosine": 0.1682,
+        "skills_verified_in_narrative_ratio": 0.2857,
+        "mandatory_gate_interaction": 1.0,
+        "word_tfidf_cosine": 0.2336,
+        "lsa_semantic_cosine": 0.4249,
+        "exp_diff": 3.0,
+        "exp_deficit_flag": 0.0,
+        "cand_exp_missing": 0.0,
+        "edu_diff": -1.0
+      },
+      "resume_excerpt": "Business / Data Analyst Candidate\nWork History: Business / Data Analyst (2021 - Present)\nTechnical Skills: analytical thinking, business intelligence, communication, data visualization, excel, looker, pandas, python, sql, stakeholder management, statistics\nExperience Highlights:\n- Automated weekly finance reporting in ",
+      "jd_excerpt": "Job Title: Mid-Level Business / Data Analyst\nWe are seeking a Mid-Level Business / Data Analyst to design, build, and scale impactful solutions.\nMandatory Requirements:\n- 2+ years of relevant industry experience\n- Strong proficiency in tableau, data visualization, sql, statistics\n- Demonstrated analytical thinking\n- Ma"
+    },
+    {
+      "candidate_id": "TE_C0055",
+      "job_id": "TE_J0025",
+      "job_category": "Data Engineer",
+      "candidate_primary_role": "Data Engineer",
+      "match_archetype": "same_domain",
+      "true_label": "Suitable",
+      "predicted_label": "Partially Suitable",
+      "probabilities": {
+        "Unsuitable": 0.0319,
+        "Partially Suitable": 0.6629,
+        "Suitable": 0.3052
+      },
+      "experience_years_raw": 2.2,
+      "required_exp_raw": 5.0,
+      "education_raw": "Master's Degree",
+      "required_edu_raw": "Bachelor's Degree",
+      "key_features": {
+        "mandatory_skill_coverage": 1.0,
+        "overall_skill_coverage": 1.0,
+        "pair_dynamic_char_cosine": 0.3861,
+        "pair_dynamic_word_cosine": 0.1721,
+        "skills_verified_in_narrative_ratio": 0.125,
+        "mandatory_gate_interaction": 0.65,
+        "word_tfidf_cosine": 0.1935,
+        "lsa_semantic_cosine": 0.2976,
+        "exp_diff": -3.0,
+        "exp_deficit_flag": 1.0,
+        "cand_exp_missing": 0.0,
+        "edu_diff": 1.0
+      },
+      "resume_excerpt": "Data Engineer Candidate\nWork History: Data Engineer (2024 - Present)\nTechnical Skills: Apache Airflow, bigquery, cross-functional collaboration, data modeling, data warehousing, documentation, etl, java, kafka, postgresql, python, snowflake, Spark, sql\nExperience Highlights:\n- Engineered batch and streaming ETL pipelin",
+      "jd_excerpt": "Job Title: Senior Data Engineer\nWe are seeking a Senior Data Engineer to design, build, and scale impactful solutions.\nMandatory Requirements:\n- 5+ years of relevant industry experience\n- Strong proficiency in data warehousing, python, Airflow, sql, Apache Spark\n- Demonstrated cross-functional collaboration\n- Bachelor'"
+    }
+  ],
+  "sample_ood_errors": [
+    {
+      "candidate_id": "OOD_C0000",
+      "job_id": "OOD_J0021",
+      "job_category": "Robotics & Embedded AI Engineer",
+      "candidate_primary_role": "Robotics & Embedded AI Engineer",
+      "match_archetype": "same_domain",
+      "true_label": "Partially Suitable",
+      "predicted_label": "Suitable",
+      "probabilities": {
+        "Unsuitable": 0.0024,
+        "Partially Suitable": 0.14,
+        "Suitable": 0.8576
+      },
+      "experience_years_raw": 3.4,
+      "required_exp_raw": 0.0,
+      "education_raw": "Bachelor's Degree",
+      "required_edu_raw": "Bachelor's Degree",
+      "key_features": {
+        "mandatory_skill_coverage": 1.0,
+        "overall_skill_coverage": 0.7778,
+        "pair_dynamic_char_cosine": 0.3953,
+        "pair_dynamic_word_cosine": 0.1968,
+        "skills_verified_in_narrative_ratio": 0.5714,
+        "mandatory_gate_interaction": 1.0,
+        "word_tfidf_cosine": 0.1482,
+        "lsa_semantic_cosine": 0.1569,
+        "exp_diff": 3.0,
+        "exp_deficit_flag": 0.0,
+        "cand_exp_missing": 0.0,
+        "edu_diff": 0.0
+      },
+      "resume_excerpt": "Robotics & Embedded AI Engineer Candidate\nSummary: Robotics & Embedded AI Engineer with 3+ years of hands-on experience delivering production systems.\nTechnical Skills: c++20, cross-functional collaboration, cuda, kalman filtering, lidar, opencv, problem solving, ros2\nExperience Highlights:\n- Implemented real-time LiDA",
+      "jd_excerpt": "Job Title: Junior Robotics & Embedded AI Engineer\nWe are seeking a Junior Robotics & Embedded AI Engineer to design, build, and scale impactful solutions.\nMandatory Requirements:\n- 0+ years of relevant industry experience\n- Strong proficiency in ros2, c++20, rtos, cuda\n- Demonstrated cross-functional collaboration\n- Ba"
+    },
+    {
+      "candidate_id": "OOD_C0008",
+      "job_id": "OOD_J0002",
+      "job_category": "Site Reliability & FinOps Engineer",
+      "candidate_primary_role": "Site Reliability & FinOps Engineer",
+      "match_archetype": "same_domain",
+      "true_label": "Partially Suitable",
+      "predicted_label": "Suitable",
+      "probabilities": {
+        "Unsuitable": 0.0172,
+        "Partially Suitable": 0.2253,
+        "Suitable": 0.7575
+      },
+      "experience_years_raw": 1.7,
+      "required_exp_raw": 1.0,
+      "education_raw": "PhD",
+      "required_edu_raw": "Bachelor's Degree",
+      "key_features": {
+        "mandatory_skill_coverage": 1.0,
+        "overall_skill_coverage": 0.8571,
+        "pair_dynamic_char_cosine": 0.4158,
+        "pair_dynamic_word_cosine": 0.2282,
+        "skills_verified_in_narrative_ratio": 0.6667,
+        "mandatory_gate_interaction": 1.0,
+        "word_tfidf_cosine": 0.1774,
+        "lsa_semantic_cosine": 0.1627,
+        "exp_diff": 1.0,
+        "exp_deficit_flag": 0.0,
+        "cand_exp_missing": 0.0,
+        "edu_diff": 2.0
+      },
+      "resume_excerpt": "Site Reliability & FinOps Engineer Candidate\nSummary: Site Reliability & FinOps Engineer with 2+ years of hands-on experience delivering production systems.\nTechnical Skills: chaos mesh, cilium, ebpf, go, incident response, prometheus, stakeholder management, victoriametrics\nExperience Highlights:\n- Reduced multi-cloud",
+      "jd_excerpt": "Job Title: Junior Site Reliability & FinOps Engineer\nWe are seeking a Junior Site Reliability & FinOps Engineer to design, build, and scale impactful solutions.\nMandatory Requirements:\n- 1+ years of relevant industry experience\n- Strong proficiency in chaos mesh, kubecost, cilium, opentofu\n- Demonstrated incident respo"
+    },
+    {
+      "candidate_id": "OOD_C0034",
+      "job_id": "OOD_J0019",
+      "job_category": "Bioinformatics & Computational Biology",
+      "candidate_primary_role": "Bioinformatics & Computational Biology",
+      "match_archetype": "same_domain",
+      "true_label": "Partially Suitable",
+      "predicted_label": "Suitable",
+      "probabilities": {
+        "Unsuitable": 0.0714,
+        "Partially Suitable": 0.3917,
+        "Suitable": 0.5369
+      },
+      "experience_years_raw": 11.5,
+      "required_exp_raw": null,
+      "education_raw": null,
+      "required_edu_raw": null,
+      "key_features": {
+        "mandatory_skill_coverage": 0.8,
+        "overall_skill_coverage": 0.8571,
+        "pair_dynamic_char_cosine": 0.4411,
+        "pair_dynamic_word_cosine": 0.2063,
+        "skills_verified_in_narrative_ratio": 0.0,
+        "mandatory_gate_interaction": 0.75,
+        "word_tfidf_cosine": 0.0915,
+        "lsa_semantic_cosine": 0.0,
+        "exp_diff": 0.0,
+        "exp_deficit_flag": 0.0,
+        "cand_exp_missing": 0.0,
+        "edu_diff": 0.0
+      },
+      "resume_excerpt": "Bioinformatics & Computational Biology Candidate\nSummary: Bioinformatics & Computational Biology with 12+ years of hands-on experience delivering production systems.\nTechnical Skills: analytical thinking, biopython, docker, documentation, gatk, linux, r, rnaseq, samtools, snakemake, variant calling",
+      "jd_excerpt": "Job Title: Mid-Level Bioinformatics & Computational Biology\nWe are seeking a Mid-Level Bioinformatics & Computational Biology to design, build, and scale impactful solutions.\nMandatory Requirements:\n- Strong proficiency in biopython, nextflow, samtools, gatk\n- Demonstrated documentation\nPreferred / Nice to Have:\n- Expe"
+    }
+  ]
+}

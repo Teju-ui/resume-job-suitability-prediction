@@ -1,0 +1,15 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.git/
+data/
+notebooks/
+reports/
+tests/
+visualizations/
+models/candidate_models.pkl
+models/*.json
+*.log

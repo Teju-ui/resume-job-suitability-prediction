@@ -1,0 +1,176 @@
+[
+  {
+    "scenario": "Unseen Domain: Quantum Software Engineer (Strong Fit)",
+    "passed": true,
+    "reasons": [],
+    "matching_score": 79,
+    "suitability": "Suitable",
+    "matched_skills": [
+      "c++",
+      "cirq",
+      "linear algebra",
+      "pennylane",
+      "python",
+      "qiskit"
+    ],
+    "missing_mandatory_requirements": [],
+    "experience_assessment": "Meets requirement: candidate has ~4 year(s) vs. 3+ years required.",
+    "qualification_assessment": "Meets requirement: candidate holds PhD / Doctorate (Physics) (required: PhD / Doctorate)."
+  },
+  {
+    "scenario": "Fresher Resume Applying to Entry-Level Backend Role (with Degree Dates)",
+    "passed": true,
+    "reasons": [],
+    "matching_score": 81,
+    "suitability": "Suitable",
+    "matched_skills": [
+      "docker",
+      "fastapi",
+      "git",
+      "postgresql",
+      "python",
+      "sql"
+    ],
+    "missing_mandatory_requirements": [],
+    "experience_assessment": "Meets requirement: candidate has ~0.5 year(s) vs. 0-1 years required.",
+    "qualification_assessment": "Meets requirement: candidate holds completed Bachelor's Degree (Computer Science) (required: Bachelor's Degree)."
+  },
+  {
+    "scenario": "Fresher Applying to Senior Staff Architect (Confirmed Experience Mismatch)",
+    "passed": true,
+    "reasons": [],
+    "matching_score": 3,
+    "suitability": "Unsuitable",
+    "matched_skills": [],
+    "missing_mandatory_requirements": [
+      "aws",
+      "go",
+      "kubernetes",
+      "microservices",
+      "system design",
+      "terraform",
+      "Minimum 8+ years experience (resume states ~0.5 yrs)",
+      "Master's Degree / MBA (resume states Bachelor's Degree)"
+    ],
+    "experience_assessment": "Confirmed experience mismatch: candidate states ~0.5 year(s), which is below the required 8+ years.",
+    "qualification_assessment": "Confirmed qualification mismatch: candidate holds completed Bachelor's Degree (Computer Science), while the job requires Master's Degree / MBA."
+  },
+  {
+    "scenario": "Incomplete Resume (Missing Exp & Edu) with Strong Unfamiliar Stack",
+    "passed": true,
+    "reasons": [],
+    "matching_score": 72,
+    "suitability": "Suitable",
+    "matched_skills": [
+      "cilium",
+      "ebpf",
+      "kubecost",
+      "kubernetes",
+      "opentofu"
+    ],
+    "missing_mandatory_requirements": [],
+    "experience_assessment": "Not mentioned in resume: candidate experience duration is unstated, so it cannot be verified against the job requirement (3+ years) and is not treated as a confirmed mismatch.",
+    "qualification_assessment": "Not mentioned in resume: formal education is unstated against the job requirement (Bachelor's Degree); not treated as a confirmed mismatch."
+  },
+  {
+    "scenario": "Resume with Heavy Irrelevant Content & Missing Mandatory Skills",
+    "passed": true,
+    "reasons": [],
+    "matching_score": 1,
+    "suitability": "Unsuitable",
+    "matched_skills": [],
+    "missing_mandatory_requirements": [
+      "cuda",
+      "docker",
+      "kubernetes",
+      "mlflow",
+      "python",
+      "pytorch"
+    ],
+    "experience_assessment": "Meets requirement: candidate has ~6 year(s) vs. 4+ years required.",
+    "qualification_assessment": "Meets requirement: candidate holds Bachelor's Degree (required: Bachelor's Degree)."
+  },
+  {
+    "scenario": "Different Formatting (Pipe-delimited + Spelling Variations)",
+    "passed": true,
+    "reasons": [],
+    "matching_score": 76,
+    "suitability": "Suitable",
+    "matched_skills": [
+      "airflow",
+      "aws",
+      "etl",
+      "postgresql",
+      "python",
+      "snowflake",
+      "spark"
+    ],
+    "missing_mandatory_requirements": [],
+    "experience_assessment": "Meets requirement: candidate has ~6.8 year(s) vs. 4+ years required.",
+    "qualification_assessment": "Meets requirement: Candidate holds Master's Degree / MBA (Data Science) (required: Bachelor's Degree)."
+  },
+  {
+    "scenario": "Software Developer Intern (Full-Stack + ML Student Profile)",
+    "passed": true,
+    "reasons": [],
+    "matching_score": 81,
+    "suitability": "Suitable",
+    "matched_skills": [
+      "backend development",
+      "css",
+      "data structures and algorithms",
+      "flask",
+      "frontend development",
+      "git",
+      "html",
+      "java",
+      "javascript",
+      "mongodb",
+      "node.js",
+      "object-oriented programming",
+      "python",
+      "react",
+      "relational databases",
+      "sql",
+      "web development"
+    ],
+    "missing_mandatory_requirements": [],
+    "experience_assessment": "Not mentioned in either the resume or the job description (cannot be confidently extracted; no mismatch assumed).",
+    "qualification_assessment": "Candidate holds completed Bachelor's Degree (Computer Science); job description does not specify a formal degree requirement."
+  },
+  {
+    "scenario": "Unseen Profile: Backend Intern Missing Frontend & SQL Evidence",
+    "passed": true,
+    "reasons": [],
+    "matching_score": 2,
+    "suitability": "Unsuitable",
+    "matched_skills": [],
+    "missing_mandatory_requirements": [
+      "backend development",
+      "css",
+      "html",
+      "java or javascript",
+      "node.js or flask",
+      "react",
+      "sql"
+    ],
+    "experience_assessment": "Not mentioned in either the resume or the job description (cannot be confidently extracted; no mismatch assumed).",
+    "qualification_assessment": "Candidate holds Bachelor's Degree; job description does not specify a formal degree requirement."
+  },
+  {
+    "scenario": "Unseen Company & Responsibilities Separation (CloudScale Inc. Intern)",
+    "passed": true,
+    "reasons": [],
+    "matching_score": 52,
+    "suitability": "Partially Suitable",
+    "matched_skills": [
+      "dbms",
+      "javascript",
+      "python",
+      "react"
+    ],
+    "missing_mandatory_requirements": [],
+    "experience_assessment": "Not mentioned in either the resume or the job description (cannot be confidently extracted; no mismatch assumed).",
+    "qualification_assessment": "Meets requirement: candidate is currently pursuing Bachelor's Degree (Information Technology) (expected 2027), satisfying the requirement for candidates pursuing Bachelor's Degree."
+  }
+]
